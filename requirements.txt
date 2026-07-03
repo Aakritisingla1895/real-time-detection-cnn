@@ -1,0 +1,7 @@
+# Python supported: 3.8 – 3.11
+tensorflow-cpu>=2.10,<2.13
+numpy>=1.22,<1.26
+pandas>=1.5,<2.1
+scikit-learn>=1.1,<1.4
+tqdm>=4.64,<5.0
+Pillow>=9.3,<11.0
